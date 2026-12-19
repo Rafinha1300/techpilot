@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Practical PC gaming guides, setup advice, useful tools and carefully researched gear recommendations.">
+  <meta name="theme-color" content="#0b1020">
+  <title>TechPilot — Play smarter. Build better.</title>
+  <style>
+    :root{--bg:#090e1b;--panel:#111a2d;--panel2:#17233a;--text:#f4f7ff;--muted:#a9b5ca;--line:#263550;--blue:#69a7ff;--cyan:#69e0df;--green:#9be7b1}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#142748 0,transparent 42%),var(--bg);color:var(--text);font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    header{border-bottom:1px solid var(--line);background:#090e1bdc;position:sticky;top:0;backdrop-filter:blur(14px);z-index:5}
+    nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:850;font-size:1.35rem;letter-spacing:-.7px}.brand span{color:var(--cyan)}
+    .navlinks{display:flex;gap:26px;color:var(--muted);font-size:.92rem}.navlinks a:hover{color:white}
+    .hero{padding:82px 0 64px;display:grid;grid-template-columns:1.15fr .85fr;gap:42px;align-items:center}
+    .eyebrow{color:var(--cyan);font-size:.78rem;font-weight:800;letter-spacing:1.8px;text-transform:uppercase}
+    h1{font-size:clamp(2.7rem,6vw,4.7rem);line-height:1.02;letter-spacing:-3px;margin:16px 0 20px}
+    .gradient{background:linear-gradient(90deg,var(--blue),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{font-size:1.13rem;color:var(--muted);max-width:610px}
+    .actions{display:flex;gap:13px;margin-top:28px;flex-wrap:wrap}.btn{display:inline-block;padding:12px 19px;border-radius:12px;font-weight:750;background:linear-gradient(100deg,#4389ee,#42c8ca);color:#06101e}.btn.secondary{background:transparent;color:var(--text);border:1px solid var(--line)}
+    .hero-card{background:linear-gradient(145deg,#172947,#10182a);border:1px solid #2b4165;border-radius:24px;padding:26px;box-shadow:0 25px 80px #0006}
+    .screen{border:1px solid #344a6a;border-radius:16px;padding:18px;background:#0a1222}.screen-top{display:flex;justify-content:space-between;color:var(--muted);font-size:.8rem}.bars{display:grid;gap:10px;margin-top:24px}.bar{height:11px;background:#243654;border-radius:30px;overflow:hidden}.bar i{display:block;height:100%;border-radius:30px;background:linear-gradient(90deg,#4b91f3,#65ded5)}
+    .mini-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}.mini{background:#17243a;border:1px solid #2a3c59;border-radius:12px;padding:12px;text-align:center}.mini b{display:block;font-size:1.1rem}.mini small{color:var(--muted)}
+    section{padding:52px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:22px}h2{font-size:2rem;letter-spacing:-1px;margin:5px 0}.section-head p{color:var(--muted);margin:0;max-width:520px}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(160deg,var(--panel),#0e1627);border:1px solid var(--line);border-radius:18px;padding:22px;min-height:210px;transition:.2s}.card:hover{transform:translateY(-3px);border-color:#5279a9}
+    .icon{width:42px;height:42px;border-radius:12px;background:#1d3453;display:grid;place-items:center;font-size:1.3rem;margin-bottom:18px}.card h3{margin:0 0 8px;font-size:1.12rem}.card p{color:var(--muted);font-size:.94rem;margin:0 0 16px}.arrow{color:var(--cyan);font-weight:750;font-size:.9rem}
+    .feature{display:grid;grid-template-columns:1fr 1fr;gap:22px}.featurebox{padding:28px;border-radius:20px;border:1px solid var(--line);background:var(--panel)}.featurebox ul{padding-left:19px;color:var(--muted)}.featurebox li{margin:8px 0}
+    .notice{font-size:.82rem;color:#aab7ca;border:1px solid var(--line);padding:14px 16px;border-radius:12px;margin-top:20px;background:#0e1728}
+    .newsletter{background:linear-gradient(120deg,#142c4c,#123b46);border:1px solid #31546c;border-radius:22px;padding:32px;display:flex;justify-content:space-between;align-items:center;gap:20px}.newsletter p{color:#c3d4e5;margin:5px 0 0}
+    footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:.85rem}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:55px}.cards{grid-template-columns:1fr 1fr}.feature{grid-template-columns:1fr}.navlinks{gap:13px}.navlinks a:nth-child(3){display:none}}
+    @media(max-width:540px){.wrap{width:min(100% - 28px,1120px)}.navlinks{font-size:.8rem;gap:10px}.hero{padding:45px 0}.cards{grid-template-columns:1fr}.section-head{display:block}.newsletter{display:block}.newsletter .btn{margin-top:18px}h1{letter-spacing:-2px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="brand" href="#">TECH<span>PILOT</span></a>
+  <div class="navlinks"><a href="#guides">Guides</a><a href="#gear">Gear</a><a href="#tools">Tools</a><a href="#about">About</a></div>
+</nav></div></header>
+<main>
+  <div class="wrap">
+    <section class="hero">
+      <div>
+        <div class="eyebrow">Gaming • PC • Digital tools</div>
+        <h1>Play smarter.<br><span class="gradient">Build better.</span></h1>
+        <p class="lead">Straightforward PC gaming fixes, setup advice and useful gear recommendations — without the confusing tech talk.</p>
+        <div class="actions"><a class="btn" href="#guides">Explore guides</a><a class="btn secondary" href="#gear">Browse gear</a></div>
+      </div>
+      <div class="hero-card">
+        <div class="screen">
+          <div class="screen-top"><span>YOUR NEXT UPGRADE</span><span>TECHPILOT / 01</span></div>
+          <h3 style="font-size:1.5rem;margin:20px 0 3px">A smoother setup starts here.</h3>
+          <p style="color:var(--muted);margin:0">Simple checks. Better performance. Smarter buys.</p>
+          <div class="bars"><div class="bar"><i style="width:88%"></i></div><div class="bar"><i style="width:68%"></i></div><div class="bar"><i style="width:77%"></i></div></div>
+        </div>
+        <div class="mini-grid"><div class="mini"><b>PC</b><small>Fixes</small></div><div class="mini"><b>Gear</b><small>Guides</small></div><div class="mini"><b>AI</b><small>Tools</small></div></div>
+      </div>
+    </section>
+
+    <section id="guides">
+      <div class="section-head"><div><div class="eyebrow">Start here</div><h2>Make your setup work better</h2></div><p>Useful, practical explainers designed to help gamers solve problems and make informed decisions.</p></div>
+      <div class="cards">
+        <article class="card"><div class="icon">🛠️</div><h3>Fix common PC gaming issues</h3><p>Step-by-step troubleshooting for crashes, launch errors, stuttering and settings.</p><a class="arrow" href="#contact">Guides coming soon →</a></article>
+        <article class="card"><div class="icon">🎯</div><h3>Improve your gaming setup</h3><p>Understand refresh rates, displays, audio, peripherals and practical upgrades.</p><a class="arrow" href="#contact">Guides coming soon →</a></article>
+        <article class="card"><div class="icon">🤖</div><h3>Useful AI tools</h3><p>Discover tools that can help with studying, creating content and everyday tasks.</p><a class="arrow" href="#contact">Guides coming soon →</a></article>
+      </div>
+    </section>
+
+    <section id="gear">
+      <div class="section-head"><div><div class="eyebrow">Buy better, not blindly</div><h2>Gear worth researching</h2></div><p>We will add researched comparisons and clearly labelled partner links after products and offers are verified.</p></div>
+      <div class="feature">
+        <div class="featurebox"><div class="icon">🖱️</div><h3>Gaming mice & keyboards</h3><p style="color:var(--muted)">What matters: sensor performance, shape, switches, latency and comfort.</p><ul><li>Budget-friendly picks</li><li>Competitive gaming options</li><li>Comfort and durability checks</li></ul></div>
+        <div class="featurebox"><div class="icon">🖥️</div><h3>Monitors & PC upgrades</h3><p style="color:var(--muted)">Understand the specs before spending money.</p><ul><li>Refresh rate and response time</li><li>GPU and CPU upgrade basics</li><li>Value-focused comparisons</li></ul></div>
+      </div>
+      <div class="notice"><strong>Affiliate transparency:</strong> Some future links may be affiliate links. If you buy through them, TechPilot may earn a commission at no extra cost to you. Recommendations must be independently checked; we do not claim a product is tested unless it has actually been tested.</div>
+    </section>
+
+    <section id="tools">
+      <div class="section-head"><div><div class="eyebrow">Useful resources</div><h2>Tools that save time</h2></div><p>A curated library of utilities and software, with clear notes on pricing, limitations and privacy.</p></div>
+      <div class="cards">
+        <article class="card"><div class="icon">⚙️</div><h3>PC maintenance checklist</h3><p>A simple routine for updates, storage, drivers and backups.</p><a class="arrow" href="#contact">Coming soon →</a></article>
+        <article class="card"><div class="icon">🎙️</div><h3>Audio & streaming setup</h3><p>Practical ways to reduce noise and improve voice quality.</p><a class="arrow" href="#contact">Coming soon →</a></article>
+        <article class="card"><div class="icon">✨</div><h3>Creator tool directory</h3><p>Editing, design and AI tools with free-plan details.</p><a class="arrow" href="#contact">Coming soon →</a></article>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="newsletter" id="contact"><div><div class="eyebrow">TechPilot updates</div><h2 style="margin-bottom:0">Useful tech. Less guesswork.</h2><p>We are building a practical library for PC gamers and curious creators.</p></div><a class="btn" href="mailto:hello@techpilot.example?subject=TechPilot%20question">Contact the editor</a></div>
+      <div class="notice">This is an initial website template. Product recommendations, affiliate relationships, analytics, email subscriptions and advertising are not active yet. Replace the example contact address and add verified content before publishing.</div>
+    </section>
+  </div>
+</main>
+<footer><div class="wrap foot"><span>© 2026 TechPilot. Built to make tech easier.</span><span><a href="#about">About</a> · <a href="#gear">Affiliate disclosure</a> · <a href="mailto:hello@techpilot.example">Contact</a></span></div></footer>
+</body>
+</html>
